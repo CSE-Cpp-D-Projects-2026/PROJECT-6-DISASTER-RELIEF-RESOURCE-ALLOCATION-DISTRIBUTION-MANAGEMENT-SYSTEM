@@ -12,7 +12,7 @@ private:
     int id;
     string name, location, contact;
     int families;
-    int severity; // 1 = Low, 2 = Medium, 3 = High, 4 = Critical
+    int severity; 
 public:
     Disaster() : id(0), families(0), severity(1) {}
     Disaster(int i, string n, string l, string c, int f, int s)
